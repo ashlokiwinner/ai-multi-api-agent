@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Dal Baati Churma",
+    "price": 120,
+    "available": true,
+    "description": "Traditional Rajasthani dish with ghee"
+  },
+  {
+    "name": "Laal Maas",
+    "price": 280,
+    "available": true,
+    "description": "Spicy Rajasthani mutton curry"
+  },
+  {
+    "name": "Jodhpur Special Thali",
+    "price": 199,
+    "available": true,
+    "description": "Complete Rajasthani thali with 12 items"
+  },
+  {
+    "name": "Ker Sangri",
+    "price": 150,
+    "available": true,
+    "description": "Desert beans and berries sabzi"
+  },
+  {
+    "name": "Mawa Kachori",
+    "price": 50,
+    "available": true,
+    "description": "Sweet stuffed kachori — Jodhpur specialty"
+  },
+  {
+    "name": "Pasta",
+    "price": 180,
+    "available": true,
+    "description": "Homemade pasta with tomato sauce"
+  },
+  {
+    "name": "Pizza",
+    "price": 220,
+    "available": true,
+    "description": "Wood fired pizza with fresh toppings"
+  },
+  {
+    "name": "Salad",
+    "price": 90,
+    "available": false,
+    "description": "Fresh mixed greens — currently unavailable"
+  }
+]
